@@ -143,6 +143,26 @@
       }
     },
     {
+      "id": "pa-cambria-servpro",
+      "state": "PA",
+      "body": "Central Cambria School District",
+      "company": "SERVPRO of Ebensburg",
+      "provider": "servpro-brand",
+      "kind": "invoice",
+      "date": "2025-08",
+      "until": null,
+      "discount": null,
+      "priceList": null,
+      "prevailing": false,
+      "url": "https://4.files.edl.io/8582/08/28/25/193653-ecee94a8-e7b6-409a-bb1b-12154536cc36.pdf",
+      "prices": {
+        "technician_hour": 66,
+        "supervisor_hour": 77,
+        "air_scrubber": 95,
+        "air_scrubber_large": 175
+      }
+    },
+    {
       "id": "fl-waterset",
       "state": "FL",
       "body": "Waterset North Community Development District",
@@ -323,6 +343,25 @@
         "drywall_out": 2.42,
         "baseboard_out": 1.6,
         "insulation_out": 1.85
+      }
+    },
+    {
+      "id": "ia-uiowa-2024-servpro",
+      "state": "IA",
+      "body": "University of Iowa",
+      "company": "SERVPRO Team Meyer, Iowa City",
+      "provider": "servpro-brand",
+      "kind": "invoice",
+      "date": "2024-01",
+      "until": null,
+      "discount": null,
+      "priceList": null,
+      "prevailing": false,
+      "url": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/iowasttres-meet-f77203f0e1b247d7b013d14aa3eefae7/ITEM-Attachment-001-fa9884e3100647a29ddbde9bb9b243f7.pdf",
+      "prices": {
+        "air_mover": 30,
+        "technician_hour": 50,
+        "supervisor_hour": 58
       }
     },
     {
