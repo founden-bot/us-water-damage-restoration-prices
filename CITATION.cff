@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please credit WaterDamageRepair.Now and link to the page below."
+title: "US Water Damage Restoration Unit Prices from Public Contracts, Xactimate Estimates and Invoices"
+type: dataset
+authors:
+  - name: "WaterDamageRepair.Now"
+date-released: "2026-12-24"
+license: CC-BY-4.0
+url: "https://waterdamagerepair.now/restoration-price-list"
