@@ -4,6 +4,10 @@ Verified line-item unit prices charged by US water damage restoration companies,
 
 Interactive bill checker, IICRC S500 fan/dehumidifier counter and full source table: [waterdamagerepair.now/restoration-price-list](https://waterdamagerepair.now/restoration-price-list)
 
+Water-Damage Mitigation Quote & Insurance Scope Reality Checker (checks $3,000 to $15,000 drying quotes and adjuster scopes against IICRC S500 worksheets, these public bills and 44 US rental rates, with a printable itemized question sheet): [waterdamagerepair.now/tools/mitigation-quote-checker](https://waterdamagerepair.now/tools/mitigation-quote-checker)
+
+US Drying Equipment Rental Rates (44 verified schedules across 13 companies): [waterdamagerepair.now/drying-equipment-rental-cost](https://waterdamagerepair.now/drying-equipment-rental-cost)
+
 - **Documents verified:** 29 (14 with Xactimate regional price-list codes printed on the page)
 - **Line-item unit prices:** 225 across 29 standardized line items
 - **States covered (15):** CA, CT, FL, GA, IA, MD, ME, MI, MS, OR, PA, SC, TX, VT, WA
@@ -137,6 +141,7 @@ SERVPRO is a trademark of its owner, which has no part in this dataset.
 - `data/us-water-damage-restoration-unit-prices.csv`: one row per verified line-item unit price, with document metadata and exact source URL.
 - `data/us-water-damage-restoration-documents.json`: one JSON object per public document with all extracted unit prices.
 - `data/servpro-whole-jobs.csv`: one row per whole SERVPRO job with its cause, building, total, date and paper.
+- `data/us-drying-equipment-rental-rates.csv`: 44 verified daily, weekly and monthly US rental schedules for commercial dehumidifiers, air movers, HEPA scrubbers and submersible pumps across 13 companies.
 
 Every unit price is pre-tax, business-hours, after any across-the-board contract discount stated in the document. Public-works prevailing wage documents are flagged (`prevailing_wage = yes`).
 
