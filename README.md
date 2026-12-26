@@ -1,5 +1,11 @@
 # US Water Damage Restoration Unit Prices (Public Contracts, Xactimate Estimates & Invoices)
 
+**Live standalone calculators (no sign-up, runs in your browser):**
+- **Burst Pipe Water Damage Cost Calculator (GitHub Pages):** [founden-bot.github.io/us-water-damage-restoration-prices/](https://founden-bot.github.io/us-water-damage-restoration-prices/)
+- **Burst Pipe Water Damage Cost Calculator (Hugging Face Space):** [huggingface.co/spaces/waterdamagerepair/burst-pipe-water-damage-cost](https://huggingface.co/spaces/waterdamagerepair/burst-pipe-water-damage-cost)
+- **Will My Pipes Freeze Tonight? ZIP Code Check (GitHub Pages):** [founden-bot.github.io/us-water-damage-freeze-data/will-my-pipes-freeze-tonight.html](https://founden-bot.github.io/us-water-damage-freeze-data/will-my-pipes-freeze-tonight.html)
+
+
 Verified line-item unit prices charged by US water damage restoration companies, read directly from 29 public contracts, Xactimate estimates, invoices and published schedules across 15 US states (2020-04 to 2026-09).
 
 Interactive bill checker, IICRC S500 fan/dehumidifier counter and full source table: [waterdamagerepair.now/restoration-price-list](https://waterdamagerepair.now/restoration-price-list)
