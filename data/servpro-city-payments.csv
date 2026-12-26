@@ -1,0 +1,485 @@
+company,city,state_code,paid_for,month,amount_usd,amount_usd_in_2026_11_prices,source_url,read_on,page
+SERVPRO,Kansas City,MO,Claims against its water system,2016-01,5301.93,7520.22,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-01,11859.31,16821.16,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-01,12245.64,17369.13,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-02,825.22,1169.52,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-02,3237.86,4588.78,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-02,5315.59,7533.40,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-02,7895.51,11189.73,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-03,4862.50,6861.72,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-03,12867.74,18158.31,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-05,40551.66,56724.96,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-06,1440.70,2008.70,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-06,3482.16,4855.01,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-06,7457.41,10397.51,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-06,7967.00,11108.01,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-07,3010.70,4204.48,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-07,5355.30,7478.74,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-08,8877.53,12386.21,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-09,283.13,394.08,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-09,625.00,869.93,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-09,1937.20,2696.36,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-09,1970.00,2742.01,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-09,3158.46,4396.21,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-09,5867.40,8166.75,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-09,6899.92,9603.89,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-09,7120.89,9911.46,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-09,7580.08,10550.60,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-09,13412.05,18668.03,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-09,16330.00,22729.48,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-09,23898.37,33263.78,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-10,557.00,774.31,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-10,735.00,1021.76,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-10,2219.60,3085.58,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-10,2534.95,3523.97,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-10,3765.51,5234.63,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-10,4922.19,6842.59,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-10,5073.14,7052.43,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-10,5195.00,7221.84,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-10,6415.26,8918.19,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-10,6929.55,9633.13,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-10,7500.00,10426.14,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-10,7728.84,10744.26,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-10,8517.79,11841.02,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-10,9285.73,12908.57,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-10,9781.79,13598.17,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-10,10069.00,13997.44,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-10,12140.28,16876.83,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-10,12327.89,17137.64,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-10,13272.82,18451.23,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-10,15853.53,22038.81,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-10,17442.55,24247.79,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-10,157924.52,219539.05,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-11,590.90,822.72,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-11,604.26,841.32,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-11,797.03,1109.72,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-11,3026.25,4213.50,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-11,4369.59,6083.86,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-11,4465.20,6216.98,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-11,5925.29,8249.88,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-12,880.00,1224.84,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-12,2276.84,3169.05,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-12,2760.00,3841.54,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-12,89282.30,124268.63,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2016-12,151186.60,210430.87,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2017-01,161.25,223.14,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2017-01,3114.75,4310.18,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2017-01,7009.50,9699.73,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2017-01,31344.99,43375.12,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2017-01,38564.16,53364.99,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2017-02,10110.00,13946.32,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2017-02,64543.35,89034.81,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2017-03,900.50,1241.19,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2017-03,1095.53,1510.01,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2017-03,3039.11,4188.92,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2017-03,3496.00,4818.67,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2017-03,4732.18,6522.54,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2017-03,7972.20,10988.38,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2017-03,8165.45,11254.74,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2017-03,15056.60,20753.07,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2017-03,35778.54,49314.89,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2017-05,294.50,404.37,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2017-05,735.00,1009.22,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2017-05,5934.43,8148.50,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2017-05,17226.60,23653.64,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2017-06,578.01,792.94,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2017-06,918.50,1260.04,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2017-06,4840.11,6639.87,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2017-06,190498.35,261333.98,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2017-07,4835.29,6637.84,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2017-07,5650.90,7757.50,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2017-07,12287.70,16868.44,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2017-08,1601.78,2192.34,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2017-08,6412.44,8776.66,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2017-09,5959.10,8113.22,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2017-11,3109.30,4235.83,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2017-11,66184.80,90164.31,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2017-12,1747.60,2382.18,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-01,1635.00,2216.61,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-01,1721.20,2333.48,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-01,2183.30,2959.96,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-01,2265.08,3070.83,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-01,6459.80,8757.73,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-03,362.50,488.13,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-03,4245.85,5717.30,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-03,6021.30,8108.06,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-05,3446.20,4603.01,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-05,7844.70,10477.98,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-06,18038.30,24054.98,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-07,3596.00,4795.12,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-08,598.20,797.23,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-08,906.00,1207.44,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-08,1021.50,1361.37,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-08,2752.50,3668.31,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-08,3518.60,4689.31,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-08,5100.50,6797.54,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-08,5813.52,7747.79,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-08,7733.80,10306.99,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-08,11352.80,15130.10,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-09,1365.80,1818.12,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-09,4495.14,5983.81,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-09,5921.30,7882.28,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-10,1832.25,2434.74,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-10,2596.05,3449.70,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-10,3511.10,4665.64,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-10,3933.20,5226.54,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-10,4556.00,6054.13,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-10,12326.50,16379.77,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-10,17589.20,23372.97,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-12,867.90,1160.87,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-12,1020.15,1364.52,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-12,1158.50,1549.57,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-12,2278.70,3047.91,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-12,4351.30,5820.14,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-12,6973.49,9327.48,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2018-12,101552.01,135832.23,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-01,2.00,2.67,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-01,1812.12,2419.21,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-01,10096.58,13479.11,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-01,10317.51,13774.06,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-01,63611.16,84922.03,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-02,1527.40,2030.52,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-02,4837.40,6430.83,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-02,6973.49,9270.55,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-03,4401.70,5818.79,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-03,4546.30,6009.94,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-03,9975.61,13187.17,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-03,10603.50,14017.20,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-03,21182.53,28002.05,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-04,1422.50,1870.56,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-04,2962.00,3894.96,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-04,9238.20,12148.03,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-04,35843.10,47132.89,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-05,7417.80,9733.52,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-06,1527.30,2003.70,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-07,1835.39,2403.87,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-07,2058.30,2695.83,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-07,7521.79,9851.55,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-08,1204.01,1577.01,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-09,1669.10,2184.48,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-09,2294.50,3002.99,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-09,2470.03,3232.72,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-09,2505.97,3279.75,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-09,4150.39,5431.93,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-09,7039.14,9212.66,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-09,12427.65,16265.01,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-09,16333.95,21377.48,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-09,18953.72,24806.17,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-10,650.63,849.59,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-10,1577.84,2060.33,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-10,12812.65,16730.64,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-10,15280.54,19953.19,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-11,3109.54,4062.59,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-11,7415.21,9687.91,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-11,13212.73,17262.32,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-12,2942.85,3848.31,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-12,4326.03,5657.07,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2019-12,7427.20,9712.41,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2020-01,2417.50,3149.10,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2020-02,1233.93,1602.96,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2020-02,1734.28,2252.95,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2020-02,2072.30,2692.06,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2020-02,5347.90,6947.28,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2020-02,11819.90,15354.84,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2020-04,3801.00,4981.84,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2020-04,3901.56,5113.64,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2020-04,217817.83,285486.13,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2020-04,232250.42,304402.42,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2020-05,12445.29,16311.28,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2020-06,625.50,815.34,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2020-12,14704.28,18970.13,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2020-12,90953.16,117339.54,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2020-12,91384.12,117895.53,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its water system,2020-12,157632.97,203363.80,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-01,6953.96,9863.45,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-03,1230.34,1736.19,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-03,4051.68,5717.53,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-03,4336.62,6119.62,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-03,8123.30,11463.20,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-04,5193.25,7293.87,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-04,5386.44,7565.21,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-04,6275.28,8813.58,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-05,3063.45,4285.25,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-05,7531.05,10534.67,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-06,2561.76,3571.74,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-06,2610.58,3639.81,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-06,4200.77,5856.93,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-06,4471.70,6234.68,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-06,4793.62,6683.52,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-06,4965.74,6923.50,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-06,5894.95,8219.05,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-06,5921.20,8255.65,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-06,5962.36,8313.04,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-06,6563.31,9150.91,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-06,6829.10,9521.49,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-06,7225.00,10073.48,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-06,7264.23,10128.17,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-07,3135.20,4378.35,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-07,5864.95,8190.48,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-09,397.50,553.27,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-09,3868.66,5384.73,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-09,14983.13,20854.79,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-09,17750.56,24706.74,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-09,19555.30,27218.73,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-10,5137.91,7142.47,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-10,6783.70,9430.37,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-10,11013.34,15310.21,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-10,11037.35,15343.59,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-11,8917.68,12416.24,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-12,4325.40,6020.36,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2016-12,11836.00,16474.08,https://data.kcmo.org/d/4mdg-usvj,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-01,570.25,789.11,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-01,3677.65,5089.12,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-01,3990.17,5521.59,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-01,5768.23,7982.06,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-01,7109.18,9837.67,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-01,7792.76,10783.60,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-01,10967.29,15176.51,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-01,13947.65,19300.72,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-01,15823.55,21896.59,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-03,3423.00,4718.05,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-03,5098.33,7027.22,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-03,5526.33,7617.15,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-03,6015.83,8291.84,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-04,6111.53,8398.84,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-04,7054.73,9695.05,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-05,435.50,597.98,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-05,1487.34,2042.25,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-05,2149.50,2951.45,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-05,3004.36,4125.25,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-05,3491.80,4794.55,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-05,3509.00,4818.17,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-05,3531.00,4848.37,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-05,3747.92,5146.22,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-05,3903.92,5360.43,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-05,4103.86,5634.96,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-05,4104.97,5636.49,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-05,4125.10,5664.13,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-05,4468.46,6135.59,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-05,4549.00,6246.18,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-05,6247.28,8578.07,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-05,9319.43,12796.40,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-05,10161.89,13953.17,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-05,10624.80,14588.79,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-05,10700.22,14692.35,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-05,10742.31,14750.14,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-05,10950.87,15036.51,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-05,11387.19,15635.62,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-06,3565.25,4890.97,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-06,3721.00,5104.63,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-07,440.75,605.06,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-07,6656.11,9137.45,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-07,23842.25,32730.42,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-08,3984.90,5454.10,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-08,4835.42,6618.20,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-08,4931.40,6749.57,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-08,5483.30,7504.95,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-08,6065.50,8301.80,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-08,6162.92,8435.14,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-08,6455.40,8835.46,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-08,6723.90,9202.95,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-08,9185.68,12572.37,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-08,9926.06,13585.72,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-08,13299.92,18203.50,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-08,16680.90,22831.02,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-08,16850.58,23063.26,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-08,21300.80,29154.24,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-08,96753.82,132426.22,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-08,207449.29,283934.28,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-09,1709.00,2326.78,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-09,4472.30,6088.96,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-09,6511.40,8865.16,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-09,8408.55,11448.10,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-09,9511.00,12949.07,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-09,15442.00,21024.03,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-10,1155.80,1574.60,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-10,9906.20,13495.66,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-10,26637.60,36289.59,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2017-12,181.30,247.13,https://data.kcmo.org/d/ajsz-qffb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-01,7953.75,10783.11,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-02,1661.30,2242.10,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-02,6392.21,8626.97,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-02,8851.10,11945.51,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-03,1564.30,2106.43,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-03,3157.50,4251.77,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-03,5281.10,7111.33,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-03,5334.07,7182.66,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-03,6661.10,8969.59,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-03,7414.00,9983.41,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-03,8310.90,11191.14,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-03,10696.90,14404.04,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-03,33494.10,45101.89,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-04,273.00,366.16,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-04,3057.80,4101.22,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-04,3892.30,5220.47,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-04,3911.20,5245.82,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-04,6779.50,9092.87,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-04,14381.56,19288.99,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-05,3357.90,4485.07,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-06,1782.70,2377.32,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-06,3729.10,4972.94,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-06,9711.60,12950.91,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-06,10894.90,14528.90,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-06,22478.51,29976.22,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-07,1074.00,1432.14,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-08,545.70,727.27,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-08,3201.20,4266.30,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-08,4216.45,5619.35,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-08,4389.65,5850.17,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-08,6501.20,8664.28,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-09,4193.80,5582.67,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-09,5406.80,7197.39,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-10,2384.03,3167.96,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-10,4582.30,6089.08,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-10,11800.06,15680.22,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-11,248.08,330.76,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-11,1797.93,2397.16,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-11,9974.22,13298.54,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-11,19122.54,25495.91,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-11,20007.85,26676.29,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-12,5326.30,7124.26,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-12,5755.00,7697.68,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-12,6840.30,9149.33,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-12,8073.80,10799.22,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2018-12,11371.80,15210.50,https://data.kcmo.org/d/m9b5-66q2,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-02,329.00,437.37,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-02,3403.40,4524.47,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-02,12938.80,17200.82,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-02,25355.95,33708.16,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-02,79454.19,105626.27,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-02,88747.47,117980.74,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-02,101471.37,134895.87,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-02,106834.01,142024.96,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-03,1601.30,2116.82,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-03,6012.20,7947.77,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-03,13890.72,18362.71,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-04,2491.90,3276.79,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-04,4674.54,6146.92,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-04,5521.69,7260.90,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-04,5964.97,7843.80,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-04,6056.30,7963.90,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-04,9306.59,12237.96,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-04,110705.78,145575.67,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-04,260014.19,341912.94,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-04,298923.59,393077.95,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-05,1618.80,2124.16,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-05,11362.70,14909.96,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-05,13717.40,17999.76,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-05,20636.90,27079.42,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-05,235976.28,309644.46,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-06,111.25,145.95,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-06,837.00,1098.08,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-06,1018.00,1335.54,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-06,1408.58,1847.95,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-06,8974.80,11774.25,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-06,9632.60,12637.23,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-06,11275.10,14792.07,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-06,11603.70,15223.17,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-06,11867.50,15569.25,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-06,12363.80,16220.36,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-06,12606.00,16538.11,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-06,13131.99,17228.17,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-06,13137.45,17235.33,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-06,13804.80,18110.84,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-06,14172.10,18592.71,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-06,15086.67,19792.56,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-06,16985.10,22283.15,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-06,17356.30,22770.14,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-06,31600.40,41457.30,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-07,1532.00,2006.51,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-07,2725.71,3569.96,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-07,5205.62,6817.98,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-07,7197.50,9426.82,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-07,14180.45,18572.63,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-08,1120.69,1467.88,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-08,14471.35,18954.59,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-08,15090.29,19765.28,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-09,4258.08,5572.87,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-09,7671.18,10039.86,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-09,8797.25,11513.63,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-09,16236.28,21249.65,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-10,3744.68,4889.77,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-10,11263.59,14707.89,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-11,32127.50,41974.30,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-11,42122.25,55032.35,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-12,2516.43,3290.69,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-12,2994.77,3916.20,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-12,5577.23,7293.24,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2019-12,21978.59,28740.98,https://data.kcmo.org/d/iq96-2r3h,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2020-02,10327.93,13416.67,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2020-02,2685947.07,3489224.65,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2020-03,1645.40,2142.15,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2020-03,1740.75,2266.28,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2020-03,2091.44,2722.85,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2020-03,5711.04,7435.20,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2020-03,5953.40,7750.73,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2020-03,6979.88,9087.11,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2020-03,7349.68,9568.55,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2020-03,10189.07,13265.15,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2020-03,10940.37,14243.27,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2020-03,16684.07,21721.00,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2020-04,492.65,645.70,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2020-04,4280.83,5610.73,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2020-05,7345.26,9626.98,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2020-05,10521.74,13790.20,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2020-08,874.25,1130.29,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2020-08,1095.25,1416.02,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2020-08,2205.74,2851.73,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2020-08,4165.67,5385.67,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2020-08,4863.55,6287.93,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2020-08,7727.93,9991.20,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2020-08,13326.70,17229.68,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2020-08,19556.75,25284.32,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2020-10,66494.27,85813.23,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2020-11,1772.40,2288.74,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Kansas City,MO,Claims against its sewers,2020-12,5334.01,6881.46,https://data.kcmo.org/d/ump5-5ufb,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2015-08,2107.81,2972.14,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2015-08,5239.49,7388.00,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2015-09,471.50,665.88,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2015-12,2377.16,3377.32,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2016-02,992.72,1406.91,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2016-02,2619.88,3712.96,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2016-02,2930.51,4153.20,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2016-02,4792.05,6791.42,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2016-03,1177.97,1662.29,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2016-03,1340.94,1892.27,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2016-03,1541.17,2174.82,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2016-03,1703.52,2403.92,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2016-03,2644.54,3731.84,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2016-04,1406.07,1974.81,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2016-04,2172.07,3050.65,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2016-04,8811.16,12375.20,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2016-07,4950.66,6913.66,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2016-07,5790.89,8087.05,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2016-08,1728.56,2411.74,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2016-09,2545.60,3543.18,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2016-10,152.04,211.36,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2016-10,1077.49,1497.87,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2016-10,1195.38,1661.76,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2016-10,1533.18,2131.35,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2016-11,494.77,688.88,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2017-01,751.98,1040.59,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2017-01,904.39,1251.49,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2017-01,1089.77,1508.02,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2017-01,1558.65,2156.86,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2017-01,4989.54,6904.51,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2017-04,592.69,814.51,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2017-04,655.44,900.75,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2017-04,1663.36,2285.89,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2017-08,1114.06,1524.81,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2017-08,1742.43,2384.85,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2017-08,3669.49,5022.40,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2017-08,4997.98,6840.70,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2017-09,1477.06,2010.99,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2017-10,2472.40,3368.26,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2017-10,3130.97,4265.46,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2018-02,638.83,862.17,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2018-03,1501.19,2021.45,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2018-03,1722.07,2318.87,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2018-05,7439.92,9937.32,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2018-06,2947.99,3931.29,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2018-11,838.88,1118.47,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2018-11,2182.77,2910.27,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2019-02,1201.35,1597.07,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2019-04,2147.42,2823.81,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
+SERVPRO,Richmond,VA,"Sewer backups, most in basements",2019-05,1018.40,1336.33,https://data.rva.gov/d/7f6e-uc8y,2026-12-26,https://waterdamagerepair.now/restoration-price-list/servpro
