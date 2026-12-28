@@ -1,5 +1,5 @@
 {
-  "readOn": "2026-12-24",
+  "readOn": "2026-12-28",
   "records": [
     {
       "id": "ct-trumbull-crystal",
@@ -36,6 +36,7 @@
       "url": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/lawrvlga-meet-9c316dfda9244dc08445a4573027b6f0/ITEM-Attachment-001-b6fdadff292d408b89b2bc4fedff28b1.pdf",
       "prices": {
         "service_call_after": 315.32,
+        "contents_hour": 60.39,
         "supervisor_hour": 78.83,
         "monitoring_hour": 75.84,
         "air_mover": 31.0,
@@ -49,7 +50,9 @@
         "extract_hard_cat3": 0.92,
         "antimicrobial": 0.41,
         "containment": 1.33,
-        "drywall_out_4ft": 9.9
+        "drywall_out_4ft": 9.9,
+        "hepa_vac": 0.56,
+        "hepa_vac_detail": 1.09
       }
     },
     {
@@ -71,7 +74,60 @@
         "air_scrubber_large": 140.0,
         "dehu_mid": 125.0,
         "dehu_large": 145.0,
-        "air_scrubber": 80
+        "air_scrubber": 80,
+        "contents_hour": 65,
+        "hydroxyl": 245,
+        "thermal_camera": 150
+      }
+    },
+    {
+      "id": "fl-lakeworth-2-2",
+      "state": "FL",
+      "body": "City of Lake Worth Beach",
+      "company": "Rytech Tri County",
+      "provider": "rytech-restoration",
+      "kind": "estimate",
+      "date": "2026-01",
+      "until": null,
+      "discount": null,
+      "priceList": null,
+      "prevailing": false,
+      "url": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/lakewthfl-meet-a1def7696afa41ee8dfdd0605eeeddce/ITEM-Attachment-001-02a411ddce01461ba4f00d7f491a5cc0.pdf",
+      "prices": {
+        "antimicrobial": 0.38,
+        "extract_carpet": 0.6,
+        "baseboard_out": 0.7,
+        "carpet_out": 0.81,
+        "drywall_out": 1.33,
+        "insulation_out": 0.97,
+        "air_mover": 33.0,
+        "air_mover_axial": 33.0,
+        "hydroxyl": 236.45
+      }
+    },
+    {
+      "id": "fl-lakeworth-2-1",
+      "state": "FL",
+      "body": "City of Lake Worth Beach",
+      "company": "Paul Davis Restoration of Palm Beach County",
+      "provider": "paul-davis",
+      "kind": "estimate",
+      "date": "2026-01",
+      "until": null,
+      "discount": null,
+      "priceList": null,
+      "prevailing": false,
+      "url": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/lakewthfl-meet-a1def7696afa41ee8dfdd0605eeeddce/ITEM-Attachment-001-02a411ddce01461ba4f00d7f491a5cc0.pdf",
+      "prices": {
+        "antimicrobial": 0.35,
+        "extract_carpet": 0.5,
+        "baseboard_out": 0.6,
+        "carpet_out": 0.75,
+        "drywall_out": 1.1,
+        "insulation_out": 0.95,
+        "air_mover": 35.0,
+        "air_mover_axial": 42.0,
+        "hydroxyl": 230.0
       }
     },
     {
@@ -90,7 +146,9 @@
       "prices": {
         "monitoring_hour": 123.85,
         "containment": 1.54,
-        "antimicrobial": 0.49
+        "antimicrobial": 0.49,
+        "mold_hour": 115.6,
+        "hepa_vac_detail": 1.29
       }
     },
     {
@@ -139,7 +197,10 @@
         "air_mover": 36,
         "dehu_large": 175,
         "wall_cavity": 158,
-        "air_scrubber": 172
+        "air_scrubber": 172,
+        "mold_hour": 77,
+        "ozone": 151,
+        "thermal_camera": 28
       }
     },
     {
@@ -163,6 +224,26 @@
       }
     },
     {
+      "id": "nm-mora-isd-contents",
+      "state": "NM",
+      "body": "Mora Independent School District",
+      "company": "Mooring USA",
+      "provider": "mooring-usa",
+      "kind": "estimate",
+      "date": "2025-04",
+      "until": null,
+      "discount": null,
+      "priceList": "NMAL8X_FEB25",
+      "prevailing": false,
+      "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1475/Mora_Isd/79340d0d-553e-4e82-97a5-b318babe9e71/MORA_CLN_250090_Estimate_for_Contents_Cleaning.pdf?disposition=inline",
+      "prices": {
+        "contents_hour": 50.67,
+        "dehu_small": 55.55,
+        "hydroxyl": 180,
+        "air_scrubber": 74.03
+      }
+    },
+    {
       "id": "fl-waterset",
       "state": "FL",
       "body": "Waterset North Community Development District",
@@ -179,11 +260,13 @@
         "service_call": 204.48,
         "debris_haul": 220.34,
         "monitoring_hour": 80.32,
+        "contents_hour": 53.96,
         "drywall_out": 2.01,
         "insulation_out": 1.72,
         "antimicrobial": 0.39,
         "air_scrubber": 77.55,
-        "dehu_large": 130.3
+        "dehu_large": 130.3,
+        "hepa_vac_detail": 1.02
       }
     },
     {
@@ -226,7 +309,8 @@
         "monitoring_hour": 120.5,
         "antimicrobial": 0.48,
         "drywall_out_4ft": 13.5,
-        "baseboard_out": 1.1
+        "baseboard_out": 1.1,
+        "contents_hour": 62.5
       }
     },
     {
@@ -249,8 +333,115 @@
         "dehu_mid": 149.0,
         "air_scrubber_large": 150.87,
         "containment": 1.55,
+        "contents_hour": 85.0,
         "drywall_out": 3.17,
-        "insulation_out": 2.0
+        "insulation_out": 2.0,
+        "hydroxyl": 307.39,
+        "hepa_vac": 0.79,
+        "hepa_vac_detail": 1.55
+      }
+    },
+    {
+      "id": "va-gmu614-6851",
+      "state": "VA",
+      "body": "George Mason University",
+      "company": "BELFOR",
+      "provider": "belfor",
+      "kind": "contract",
+      "date": "2024-07",
+      "until": null,
+      "discount": null,
+      "priceList": null,
+      "prevailing": false,
+      "url": "https://gmu.cobblestone.software/public/ViewFile.aspx?fid=6851&cid=614",
+      "prices": {
+        "technician_hour": 59.0,
+        "supervisor_hour": 65.0,
+        "mold_hour": 77.0,
+        "air_mover": 36.0,
+        "wall_cavity": 158.0,
+        "air_scrubber": 172.0,
+        "ozone": 151.0,
+        "thermal_camera": 28.0
+      }
+    },
+    {
+      "id": "va-gmu613-6846",
+      "state": "VA",
+      "body": "George Mason University",
+      "company": "SERVPRO of Chesterfield (Bahen Inc.)",
+      "provider": "servpro-brand",
+      "kind": "contract",
+      "date": "2024-07",
+      "until": null,
+      "discount": null,
+      "priceList": null,
+      "prevailing": false,
+      "url": "https://gmu.cobblestone.software/public/ViewFile.aspx?fid=6846&cid=613",
+      "prices": {
+        "supervisor_hour": 80.0,
+        "mold_hour": 69.0,
+        "technician_hour": 65.0,
+        "air_mover_axial": 42.0,
+        "air_mover": 30.0,
+        "air_scrubber": 90.0,
+        "air_scrubber_large": 165.0,
+        "thermal_camera": 150.0,
+        "wall_cavity": 145.0,
+        "hydroxyl": 220.0,
+        "ozone": 132.0
+      }
+    },
+    {
+      "id": "va-gmu612-6844",
+      "state": "VA",
+      "body": "George Mason University",
+      "company": "BMS CAT",
+      "provider": "bms-cat",
+      "kind": "contract",
+      "date": "2024-07",
+      "until": null,
+      "discount": null,
+      "priceList": null,
+      "prevailing": false,
+      "url": "https://gmu.cobblestone.software/public/ViewFile.aspx?fid=6844&cid=612",
+      "prices": {
+        "supervisor_hour": 70.0,
+        "technician_hour": 55.0,
+        "mold_hour": 60.0,
+        "air_mover": 32.0,
+        "air_mover_axial": 38.5,
+        "air_scrubber": 110.0,
+        "air_scrubber_large": 140.0,
+        "wall_cavity": 145.0,
+        "thermal_camera": 125.0
+      }
+    },
+    {
+      "id": "va-gmu611-6842",
+      "state": "VA",
+      "body": "George Mason University",
+      "company": "Paul Davis Restoration of Suburban Virginia (Golkin Corporation)",
+      "provider": "paul-davis",
+      "kind": "contract",
+      "date": "2024-07",
+      "until": null,
+      "discount": null,
+      "priceList": null,
+      "prevailing": false,
+      "url": "https://gmu.cobblestone.software/public/ViewFile.aspx?fid=6842&cid=611",
+      "prices": {
+        "supervisor_hour": 78.0,
+        "technician_hour": 71.0,
+        "mold_hour": 81.0,
+        "contents_hour": 59.0,
+        "air_mover": 29.0,
+        "air_scrubber": 79.0,
+        "air_scrubber_large": 125.0,
+        "hydroxyl": 220.0,
+        "ozone": 143.0,
+        "thermal_camera": 146.72,
+        "wall_cavity": 115.55
       }
     },
     {
@@ -270,7 +461,9 @@
         "monitoring_hour": 60.58,
         "dehu_mid": 77.02,
         "air_scrubber_large": 120.0,
-        "drywall_out_4ft": 10.1
+        "drywall_out_4ft": 10.1,
+        "contents_hour": 54.93,
+        "hepa_vac_detail": 0.95
       }
     },
     {
@@ -346,6 +539,31 @@
       }
     },
     {
+      "id": "nj-mel-belfor",
+      "state": "NJ",
+      "body": "New Jersey Municipal Excess Liability Joint Insurance Fund",
+      "company": "BELFOR",
+      "provider": "belfor",
+      "kind": "contract",
+      "date": "2024-01",
+      "until": null,
+      "discount": null,
+      "priceList": null,
+      "prevailing": false,
+      "url": "https://njmel.org/wp-content/uploads/2024/04/Belfor-Property-Restoration.pdf",
+      "prices": {
+        "technician_hour": 68.5,
+        "supervisor_hour": 75.5,
+        "mold_hour": 77,
+        "air_mover": 28.5,
+        "dehu_large": 103.25,
+        "air_scrubber": 142.75,
+        "wall_cavity": 158,
+        "ozone": 151,
+        "thermal_camera": 28
+      }
+    },
+    {
       "id": "ia-uiowa-2024-servpro",
       "state": "IA",
       "body": "University of Iowa",
@@ -384,7 +602,8 @@
         "air_scrubber_large": 106.51,
         "containment": 1.21,
         "debris_haul": 173.41,
-        "antimicrobial": 0.38
+        "antimicrobial": 0.38,
+        "hepa_vac_detail": 0.98
       }
     },
     {
@@ -450,7 +669,9 @@
         "air_mover_axial": 35.0,
         "air_scrubber": 105.0,
         "air_scrubber_large": 150.0,
-        "desiccant_small": 800.0
+        "desiccant_small": 800.0,
+        "hydroxyl": 225,
+        "ozone": 125
       }
     },
     {
@@ -477,6 +698,25 @@
       }
     },
     {
+      "id": "va-jmu6576-contract",
+      "state": "VA",
+      "body": "James Madison University",
+      "company": "Rainbow Restoration of Greater Virginia (Fischer Restoration)",
+      "provider": "rainbow-restoration-brand",
+      "kind": "contract",
+      "date": "2023-03",
+      "until": null,
+      "discount": null,
+      "priceList": null,
+      "prevailing": false,
+      "url": "https://cipag.jmu.edu/cipag/ViewFile.aspx?fid=58060&cid=6576",
+      "prices": {
+        "supervisor_hour": 125.0,
+        "technician_hour": 105.0,
+        "mold_hour": 67.0
+      }
+    },
+    {
       "id": "ca-morongo-csd-servpro",
       "state": "CA",
       "body": "Morongo Valley fire station",
@@ -495,6 +735,34 @@
         "air_scrubber": 70.5,
         "dehu_large": 108.32,
         "air_mover": 27.78
+      }
+    },
+    {
+      "id": "va-jmu6576-contract-2",
+      "state": "VA",
+      "body": "James Madison University",
+      "company": "Rainbow Restoration of Greater Virginia (Fischer Restoration)",
+      "provider": "rainbow-restoration-brand",
+      "kind": "estimate",
+      "date": "2023-01",
+      "until": null,
+      "discount": null,
+      "priceList": "VACH8X_JAN23",
+      "prevailing": false,
+      "url": "https://cipag.jmu.edu/cipag/ViewFile.aspx?fid=58060&cid=6576",
+      "prices": {
+        "service_call": 156.13,
+        "debris_haul": 160.84,
+        "contents_hour": 52.22,
+        "dehu_large": 105.58,
+        "air_mover_axial": 28.75,
+        "air_scrubber": 70.18,
+        "containment": 0.85,
+        "hydroxyl": 225.75,
+        "monitoring_hour": 52.22,
+        "technician_hour": 52.22,
+        "baseboard_out": 0.48,
+        "extract_hard_cat3": 0.76
       }
     },
     {
@@ -563,7 +831,11 @@
         "air_scrubber": 75,
         "air_scrubber_large": 150,
         "dehu_large": 182,
-        "desiccant_small": 520
+        "desiccant_small": 520,
+        "mold_hour": 85,
+        "hydroxyl": 250,
+        "ozone": 175,
+        "thermal_camera": 125
       }
     },
     {
@@ -589,7 +861,10 @@
         "dehu_large": 135,
         "desiccant_small": 575,
         "service_call": 125,
-        "service_call_after": 250
+        "service_call_after": 250,
+        "mold_hour": 65,
+        "hydroxyl": 125,
+        "ozone": 100
       }
     },
     {
@@ -626,7 +901,56 @@
         "antimicrobial": 0.32,
         "insulation_out": 1.0,
         "heat_dry": 180,
-        "pad_out": 0.69
+        "pad_out": 0.69,
+        "hepa_vac": 0.43,
+        "hepa_vac_detail": 0.85
+      }
+    },
+    {
+      "id": "wi-newbold",
+      "state": "WI",
+      "body": "Town of Newbold",
+      "company": "ServiceMaster Recovery by Restoration Holdings",
+      "provider": "servicemaster-restore-brand",
+      "kind": "estimate",
+      "date": "2021-10",
+      "until": null,
+      "discount": null,
+      "priceList": "WIWS8X_OCT21",
+      "prevailing": false,
+      "url": "https://newboldwi.gov/wp-content/uploads/2024/03/SERVICEMASTER-REMEDIATION-QUOTE.pdf",
+      "prices": {
+        "air_scrubber": 70.93,
+        "hepa_vac_detail": 0.47,
+        "insulation_out": 0.78,
+        "antimicrobial": 0.24,
+        "contents_hour": 41.45
+      }
+    },
+    {
+      "id": "fl-fkcc",
+      "state": "FL",
+      "body": "The College of the Florida Keys",
+      "company": "BELFOR",
+      "provider": "belfor",
+      "kind": "contract",
+      "date": "2021-07",
+      "until": null,
+      "discount": null,
+      "priceList": null,
+      "prevailing": false,
+      "url": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/fkccfl-meet-5bc4b90069c341c6887cf9a6d63aa68b/ITEM-Attachment-001-7d508bc661f54e2ea3aca04e4b882d54.pdf",
+      "prices": {
+        "technician_hour": 54,
+        "supervisor_hour": 59,
+        "mold_hour": 70,
+        "air_mover": 33,
+        "dehu_large": 150,
+        "desiccant_small": 446,
+        "wall_cavity": 144,
+        "air_scrubber": 156,
+        "ozone": 137,
+        "thermal_camera": 25
       }
     },
     {
@@ -649,7 +973,31 @@
         "dehu_mid": 135,
         "dehu_large": 155,
         "air_scrubber": 79,
-        "air_scrubber_large": 125
+        "air_scrubber_large": 125,
+        "mold_hour": 57.75,
+        "ozone": 131.25,
+        "hydroxyl": 230
+      }
+    },
+    {
+      "id": "ia-exec14-servpro",
+      "state": "IA",
+      "body": "University of Iowa",
+      "company": "SERVPRO Team Meyer, Iowa City",
+      "provider": "servpro-brand",
+      "kind": "invoice",
+      "date": "2021-03",
+      "until": null,
+      "discount": null,
+      "priceList": null,
+      "prevailing": false,
+      "url": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/iowasttres-meet-967b2a77f1644b13a4c6d7046633e5aa/ITEM-Attachment-001-8dbcf95f371e44ce97103183d866ba14.pdf",
+      "prices": {
+        "supervisor_hour": 56,
+        "technician_hour": 45,
+        "air_mover": 32.5,
+        "air_scrubber": 140,
+        "debris_haul": 130.24
       }
     },
     {
@@ -687,7 +1035,12 @@
         "extract_hard": 0.22,
         "drywall_out": 0.76,
         "carpet_out": 0.46,
-        "extract_carpet": 0.46
+        "extract_carpet": 0.46,
+        "mold_hour": 59.15,
+        "hepa_vac": 0.27,
+        "hepa_vac_detail": 0.52,
+        "contents_hour": 35.89,
+        "hydroxyl": 180
       }
     }
   ]

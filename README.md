@@ -1,6 +1,6 @@
 # US Water Damage Restoration Unit Prices (Public Contracts, Xactimate Estimates & Invoices)
 
-Verified line-item unit prices charged by US water damage restoration companies, read directly from 29 public contracts, Xactimate estimates, invoices and published schedules across 15 US states (2020-04 to 2026-09).
+Verified line-item unit prices charged by US water damage restoration companies, read directly from 42 public contracts, Xactimate estimates, invoices and published schedules across 19 US states (2020-04 to 2026-09).
 
 Interactive bill checker, IICRC S500 fan/dehumidifier counter and full source table: [waterdamagerepair.now/restoration-price-list](https://waterdamagerepair.now/restoration-price-list)
 
@@ -8,44 +8,100 @@ Water-Damage Mitigation Quote & Insurance Scope Reality Checker (checks $3,000 t
 
 US Drying Equipment Rental Rates (44 verified schedules across 13 companies): [waterdamagerepair.now/drying-equipment-rental-cost](https://waterdamagerepair.now/drying-equipment-rental-cost)
 
-- **Documents verified:** 29 (14 with Xactimate regional price-list codes printed on the page)
-- **Line-item unit prices:** 225 across 29 standardized line items
-- **States covered (15):** CA, CT, FL, GA, IA, MD, ME, MI, MS, OR, PA, SC, TX, VT, WA
-- **Read and verified on:** 2026-12-24
+- **Documents verified:** 42 (17 with Xactimate regional price-list codes printed on the page)
+- **Line-item unit prices:** 370 across 36 standardized line items
+- **States covered (19):** CA, CT, FL, GA, IA, MD, ME, MI, MS, NJ, NM, OR, PA, SC, TX, VA, VT, WA, WI
+- **Read and verified on:** 2026-12-28
 
 ## Summary by line item
 
 | Line item | Unit | Low | Median | High | Docs |
 |---|---|---:|---:|---:|---:|
-| Air mover (centrifugal carpet fan) | per day | $24.88 | **$29** | $38 | 18 |
-| Axial air mover (high-volume fan) | per day | $28.29 | **$32.50** | $43 | 10 |
-| Small dehumidifier (up to 69 ppd) | per day | $71 | **$85** | $93.83 | 3 |
+| Air mover (centrifugal carpet fan) | per day | $24.88 | **$30** | $38 | 27 |
+| Axial air mover (high-volume fan) | per day | $28.29 | **$35** | $43 | 15 |
+| Small dehumidifier (up to 69 ppd) | per day | $55.55 | **$78** | $93.83 | 4 |
 | Mid-size LGR dehumidifier (70 to 109 ppd) | per day | $75.76 | **$96.02** | $149 | 15 |
-| Large LGR dehumidifier (110 to 159 ppd) | per day | $108.32 | **$140** | $182 | 11 |
-| HEPA air scrubber / negative air fan | per day | $70 | **$77.55** | $172 | 19 |
-| Large HEPA air scrubber (1,000+ CFM) | per day | $105 | **$140** | $175 | 12 |
-| Wall cavity drying / injection system | per day | $140 | **$141.78** | $158 | 4 |
+| Large LGR dehumidifier (110 to 159 ppd) | per day | $103.25 | **$137.50** | $182 | 14 |
+| HEPA air scrubber / negative air fan | per day | $70 | **$79** | $172 | 29 |
+| Large HEPA air scrubber (1,000+ CFM) | per day | $105 | **$140** | $175 | 15 |
+| Wall cavity drying / injection system | per day | $115.55 | **$144.50** | $158 | 10 |
 | Hardwood floor drying mat system | per day | Only 1 | **$180** | Only 1 | 1 |
 | Electric heat drying system | per day | $180 | **$180** | $181 | 3 |
-| Desiccant dehumidifier (up to 1,000 CFM) | per day | $520 | **$681.02** | $800 | 4 |
-| Emergency service call (business hours) | each | $125 | **$199** | $450 | 9 |
+| Desiccant dehumidifier (up to 1,000 CFM) | per day | $446 | **$575** | $800 | 5 |
+| Emergency service call (business hours) | each | $125 | **$197.73** | $450 | 10 |
 | Emergency service call (after hours) | each | $117.81 | **$294.68** | $371.20 | 9 |
-| Equipment setup, take down and monitoring | per hour | $41.94 | **$75.84** | $123.85 | 15 |
-| Water restoration technician | per hour | $35.89 | **$68.50** | $115 | 15 |
-| Project supervisor / lead technician | per hour | $58 | **$77.91** | $128 | 12 |
-| Water extraction from carpet (clean water) | per sq ft | $0.46 | **$0.52** | $0.57 | 2 |
+| Equipment setup, take down and monitoring | per hour | $41.94 | **$73.77** | $123.85 | 16 |
+| Water restoration technician | per hour | $35.89 | **$67.16** | $115 | 24 |
+| Project supervisor / lead technician | per hour | $56 | **$76.25** | $128 | 20 |
+| Water extraction from carpet (clean water) | per sq ft | $0.46 | **$0.54** | $0.60 | 4 |
 | Water extraction from hard floor (clean water) | per sq ft | $0.22 | **$0.24** | $0.26 | 2 |
 | Water extraction from carpet (Cat 3 / sewage) | per sq ft | Only 1 | **$1.43** | Only 1 | 1 |
-| Water extraction from hard floor (Cat 3 / sewage) | per sq ft | $0.87 | **$0.90** | $0.92 | 2 |
-| Tear out wet drywall, cleanup and bag | per sq ft | $0.76 | **$1.89** | $3.17 | 10 |
+| Water extraction from hard floor (Cat 3 / sewage) | per sq ft | $0.76 | **$0.87** | $0.92 | 3 |
+| Tear out wet drywall, cleanup and bag | per sq ft | $0.76 | **$1.77** | $3.17 | 12 |
 | Tear out wet drywall up to 4 ft high (flood cut) | per foot | $6.42 | **$10** | $13.50 | 4 |
-| Tear out baseboard and bag | per foot | $0.38 | **$1.13** | $1.60 | 7 |
-| Tear out and bag wet insulation | per sq ft | $0.62 | **$1.30** | $2 | 9 |
-| Tear out wet carpet, cut and bag | per sq ft | $0.46 | **$0.60** | $0.74 | 2 |
+| Tear out baseboard and bag | per foot | $0.38 | **$0.90** | $1.60 | 10 |
+| Tear out and bag wet insulation | per sq ft | $0.62 | **$1.17** | $2 | 12 |
+| Tear out wet carpet, cut and bag | per sq ft | $0.46 | **$0.75** | $0.81 | 4 |
 | Tear out wet carpet pad and bag | per sq ft | $0.44 | **$0.69** | $0.72 | 3 |
-| Apply antimicrobial agent | per sq ft | $0.10 | **$0.35** | $0.49 | 12 |
-| Containment barrier (poly sheeting) | per sq ft | $1.08 | **$1.22** | $1.55 | 7 |
-| Haul debris (pickup truck load) | each | $165 | **$196.88** | $236.39 | 4 |
+| Apply antimicrobial agent | per sq ft | $0.10 | **$0.35** | $0.49 | 15 |
+| Containment barrier (poly sheeting) | per sq ft | $0.85 | **$1.22** | $1.55 | 8 |
+| Haul debris (pickup truck load) | each | $130.24 | **$169.21** | $236.39 | 6 |
+| Mold remediation technician | per hour | $57.75 | **$70** | $115.60 | 13 |
+| Moving, inventory and packing of contents | per hour | $35.89 | **$54.93** | $85 | 11 |
+| HEPA vacuuming | per sq ft | $0.27 | **$0.50** | $0.79 | 4 |
+| HEPA vacuuming, detailed | per sq ft | $0.47 | **$0.98** | $1.55 | 9 |
+| Hydroxyl generator (smoke and mold odor) | per day | $125 | **$225.75** | $307.39 | 13 |
+| Ozone generator (odor) | per day | $100 | **$140** | $175 | 10 |
+| Thermal imaging camera | per day | $25 | **$125** | $150 | 9 |
+
+## Prices by state
+
+Each state's own public papers, the middle where there are several. One paper is one named company's price, not the going rate.
+
+| State | Papers | Technician, an hour | Setup and checks, an hour | Air mover, a day | Mid-size dehumidifier, a day | Service call | Newest paper |
+|---|---:|---:|---:|---:|---:|---:|---|
+| CA | 6 | $115 | $71.70 | $27.64 | $81.82 | $207.87 | SERVPRO of Petaluma and Rohnert Park for County of Marin, 2025-12 |
+| CT | 1 | n/a | $80.16 | $27.50 | $75.76 | n/a | Crystal Restoration Services of New England for Trumbull Housing Authority, 2026-09 |
+| FL | 8 | $54 | $80.32 | $33 | $149 | $204.48 | Rytech Tri County for City of Lake Worth Beach, 2026-01 |
+| GA | 1 | $75.84 | $75.84 | $31 | $76.26 | n/a | Provision Property Restoration for City of Lawrenceville, 2026-06 |
+| IA | 3 | $50 | n/a | $30 | $125 | n/a | Elite Restoration Services of Iowa for State of Iowa, 2026-05 |
+| ME | 3 | $68.50 | $45 | $34.65 | $113.40 | $157.33 | SERVPRO of Augusta/Waterville and Farmington/Skowhegan for State of Maine, 2025-10 |
+| MI | 1 | n/a | $60.58 | n/a | $77.02 | n/a | SERVPRO of West Sterling Heights for City of Lathrup Village, 2024-06 |
+| MS | 2 | $59 | n/a | $30 | n/a | $125 | ServiceMaster Restoration by One Call for State of Mississippi, 2022-05 |
+| NJ | 1 | $68.50 | n/a | $28.50 | n/a | n/a | BELFOR for New Jersey Municipal Excess Liability Joint Insurance Fund, 2024-01 |
+| OR | 1 | n/a | n/a | $29 | $135 | n/a | Interstate Restoration, now First Onsite for League of Oregon Cities, 2021-05 |
+| PA | 1 | $66 | n/a | n/a | n/a | n/a | SERVPRO of Ebensburg for Central Cambria School District, 2025-08 |
+| SC | 2 | n/a | $41.97 | $26.56 | $95.51 | n/a | Rumsey Construction & Renovation for University of South Carolina, 2023-07 |
+| TX | 1 | $68.31 | n/a | $29.70 | n/a | n/a | SERVPRO of Amarillo for TXShare, North Central Texas Council of Governments, 2024-05 |
+| VA | 6 | $62 | $52.22 | $31 | n/a | $156.13 | BELFOR for George Mason University, 2024-07 |
+| VT | 1 | $75 | n/a | n/a | $145 | n/a | PuroClean Managed Services for State of Vermont, 2023-07 |
+| WA | 1 | $100.45 | $100.45 | $33 | $85 | $282.74 | SERVPRO of Central Seattle for Washington State Patrol, 2024-01 |
+
+## Rebuilding: drywall, paint, floors, trim and roof
+
+Xactimate's own price list is sold by subscription. These 99 prices stand in 14 estimates and price lists that public bodies in 11 states published, 12 of them with an Xactimate price list code on the page. Each is for the new work alone, before tax, overhead and profit.
+
+With prices by state and a check of a line on your own estimate: [waterdamagerepair.now/restoration-price-list/rebuild](https://waterdamagerepair.now/restoration-price-list/rebuild)
+
+| Line | Unit | Low | Median | High | Papers |
+|---|---|---:|---:|---:|---:|
+| Drywall, 1/2 inch, hung and finished | square foot | $2.07 | **$2.53** | $2.86 | 4 |
+| Drywall, 5/8 inch, hung and finished | square foot | $2.16 | **$2.27** | $3.35 | 3 |
+| Texture on drywall | square foot | $1.01 | **$1.69** | $3.32 | 4 |
+| Wall insulation, 4-inch batts | square foot | $0.90 | **$1.33** | $1.78 | 6 |
+| Primer, one coat | square foot | $0.58 | **$0.90** | $1.19 | 5 |
+| Sealer and one coat of paint | square foot | $0.87 | **$1.10** | $1.15 | 3 |
+| Paint, two coats | square foot | $1.01 | **$1.47** | $1.97 | 4 |
+| Baseboard, 3 to 5 1/2 inches high | foot | $3.91 | **$5.08** | $9.13 | 5 |
+| Painting baseboard, two coats | foot | $1.74 | **$1.96** | $2.21 | 4 |
+| Vinyl plank floor | square foot | $4.32 | **$5.10** | $12.04 | 4 |
+| Ceramic or porcelain tile floor | square foot | $8.79 | **$14.83** | $15.22 | 3 |
+| Ice and water barrier | square foot | $1.62 | **$2** | $2.06 | 3 |
+| Covering floors during the work | square foot | $0.31 | **$0.54** | $1.08 | 3 |
+| Cleaning after the work | square foot | $0.24 | **$0.35** | $0.62 | 10 |
+| Dumpster, 20 to 40 yards | each | $490 | **$1,080** | $1,243.85 | 7 |
+
+Lines that only one or two papers print are in the file, not in this table.
 
 ## What SERVPRO charged for whole jobs
 
@@ -167,6 +223,7 @@ SERVPRO is a trademark of its owner, which has no part in this dataset.
 
 - `data/us-water-damage-restoration-unit-prices.csv`: one row per verified line-item unit price, with document metadata and exact source URL.
 - `data/us-water-damage-restoration-documents.json`: one JSON object per public document with all extracted unit prices.
+- `data/us-rebuild-unit-prices.csv`: one row per price for putting a room back (drywall, paint, insulation, floors, trim, roof), with the line's own words, its paper and its Xactimate price list code.
 - `data/servpro-whole-jobs.csv`: one row per whole SERVPRO job with its cause, building, total, date and paper.
 - `data/servpro-city-payments.csv`: one row per payment two cities made to SERVPRO after their own sewer or water pipes damaged a property, with its month, its amount then and in today's money, and the open record it stands in.
 - `data/us-drying-equipment-rental-rates.csv`: 44 verified daily, weekly and monthly US rental schedules for commercial dehumidifiers, air movers, HEPA scrubbers and submersible pumps across 13 companies.
