@@ -1,6 +1,6 @@
 # US Water Damage Restoration Unit Prices (Public Contracts, Xactimate Estimates & Invoices)
 
-Verified line-item unit prices charged by US water damage restoration companies, read directly from 42 public contracts, Xactimate estimates, invoices and published schedules across 19 US states (2020-04 to 2026-09).
+Verified line-item unit prices charged by US water damage restoration companies, read directly from 43 public contracts, Xactimate estimates, invoices and published schedules across 19 US states (2020-04 to 2026-09).
 
 Interactive bill checker, IICRC S500 fan/dehumidifier counter and full source table: [waterdamagerepair.now/restoration-price-list](https://waterdamagerepair.now/restoration-price-list)
 
@@ -8,8 +8,8 @@ Water-Damage Mitigation Quote & Insurance Scope Reality Checker (checks $3,000 t
 
 US Drying Equipment Rental Rates (44 verified schedules across 13 companies): [waterdamagerepair.now/drying-equipment-rental-cost](https://waterdamagerepair.now/drying-equipment-rental-cost)
 
-- **Documents verified:** 42 (17 with Xactimate regional price-list codes printed on the page)
-- **Line-item unit prices:** 370 across 36 standardized line items
+- **Documents verified:** 43 (17 with Xactimate regional price-list codes printed on the page)
+- **Line-item unit prices:** 378 across 36 standardized line items
 - **States covered (19):** CA, CT, FL, GA, IA, MD, ME, MI, MS, NJ, NM, OR, PA, SC, TX, VA, VT, WA, WI
 - **Read and verified on:** 2026-12-28
 
@@ -17,22 +17,22 @@ US Drying Equipment Rental Rates (44 verified schedules across 13 companies): [w
 
 | Line item | Unit | Low | Median | High | Docs |
 |---|---|---:|---:|---:|---:|
-| Air mover (centrifugal carpet fan) | per day | $24.88 | **$30** | $38 | 27 |
+| Air mover (centrifugal carpet fan) | per day | $24.88 | **$30** | $38 | 28 |
 | Axial air mover (high-volume fan) | per day | $28.29 | **$35** | $43 | 15 |
 | Small dehumidifier (up to 69 ppd) | per day | $55.55 | **$78** | $93.83 | 4 |
 | Mid-size LGR dehumidifier (70 to 109 ppd) | per day | $75.76 | **$96.02** | $149 | 15 |
 | Large LGR dehumidifier (110 to 159 ppd) | per day | $103.25 | **$137.50** | $182 | 14 |
-| HEPA air scrubber / negative air fan | per day | $70 | **$79** | $172 | 29 |
+| HEPA air scrubber / negative air fan | per day | $70 | **$79** | $172 | 30 |
 | Large HEPA air scrubber (1,000+ CFM) | per day | $105 | **$140** | $175 | 15 |
-| Wall cavity drying / injection system | per day | $115.55 | **$144.50** | $158 | 10 |
+| Wall cavity drying / injection system | per day | $115.55 | **$145** | $158 | 11 |
 | Hardwood floor drying mat system | per day | Only 1 | **$180** | Only 1 | 1 |
 | Electric heat drying system | per day | $180 | **$180** | $181 | 3 |
 | Desiccant dehumidifier (up to 1,000 CFM) | per day | $446 | **$575** | $800 | 5 |
 | Emergency service call (business hours) | each | $125 | **$197.73** | $450 | 10 |
 | Emergency service call (after hours) | each | $117.81 | **$294.68** | $371.20 | 9 |
 | Equipment setup, take down and monitoring | per hour | $41.94 | **$73.77** | $123.85 | 16 |
-| Water restoration technician | per hour | $35.89 | **$67.16** | $115 | 24 |
-| Project supervisor / lead technician | per hour | $56 | **$76.25** | $128 | 20 |
+| Water restoration technician | per hour | $35.89 | **$68.31** | $115 | 25 |
+| Project supervisor / lead technician | per hour | $56 | **$75.50** | $128 | 21 |
 | Water extraction from carpet (clean water) | per sq ft | $0.46 | **$0.54** | $0.60 | 4 |
 | Water extraction from hard floor (clean water) | per sq ft | $0.22 | **$0.24** | $0.26 | 2 |
 | Water extraction from carpet (Cat 3 / sewage) | per sq ft | Only 1 | **$1.43** | Only 1 | 1 |
@@ -46,13 +46,13 @@ US Drying Equipment Rental Rates (44 verified schedules across 13 companies): [w
 | Apply antimicrobial agent | per sq ft | $0.10 | **$0.35** | $0.49 | 15 |
 | Containment barrier (poly sheeting) | per sq ft | $0.85 | **$1.22** | $1.55 | 8 |
 | Haul debris (pickup truck load) | each | $130.24 | **$169.21** | $236.39 | 6 |
-| Mold remediation technician | per hour | $57.75 | **$70** | $115.60 | 13 |
+| Mold remediation technician | per hour | $57.75 | **$73.50** | $115.60 | 14 |
 | Moving, inventory and packing of contents | per hour | $35.89 | **$54.93** | $85 | 11 |
 | HEPA vacuuming | per sq ft | $0.27 | **$0.50** | $0.79 | 4 |
 | HEPA vacuuming, detailed | per sq ft | $0.47 | **$0.98** | $1.55 | 9 |
 | Hydroxyl generator (smoke and mold odor) | per day | $125 | **$225.75** | $307.39 | 13 |
-| Ozone generator (odor) | per day | $100 | **$140** | $175 | 10 |
-| Thermal imaging camera | per day | $25 | **$125** | $150 | 9 |
+| Ozone generator (odor) | per day | $100 | **$143** | $191 | 11 |
+| Thermal imaging camera | per day | $25 | **$76.50** | $150 | 10 |
 
 ## Prices by state
 
@@ -73,7 +73,7 @@ Each state's own public papers, the middle where there are several. One paper is
 | PA | 1 | $66 | n/a | n/a | n/a | n/a | SERVPRO of Ebensburg for Central Cambria School District, 2025-08 |
 | SC | 2 | n/a | $41.97 | $26.56 | $95.51 | n/a | Rumsey Construction & Renovation for University of South Carolina, 2023-07 |
 | TX | 1 | $68.31 | n/a | $29.70 | n/a | n/a | SERVPRO of Amarillo for TXShare, North Central Texas Council of Governments, 2024-05 |
-| VA | 6 | $62 | $52.22 | $31 | n/a | $156.13 | BELFOR for George Mason University, 2024-07 |
+| VA | 7 | $65 | $52.22 | $32 | n/a | $156.13 | BELFOR for George Mason University, 2026-01 |
 | VT | 1 | $75 | n/a | n/a | $145 | n/a | PuroClean Managed Services for State of Vermont, 2023-07 |
 | WA | 1 | $100.45 | $100.45 | $33 | $85 | $282.74 | SERVPRO of Central Seattle for Washington State Patrol, 2024-01 |
 
@@ -102,6 +102,27 @@ With prices by state and a check of a line on your own estimate: [waterdamagerep
 | Dumpster, 20 to 40 yards | each | $490 | **$1,080** | $1,243.85 | 7 |
 
 Lines that only one or two papers print are in the file, not in this table.
+
+## SERVPRO, BELFOR, Paul Davis and BMS CAT for the same buyer
+
+George Mason University in Virginia signed contracts with all four in July 2024, in force until July 2027, and each holds the company's price list. BELFOR's prices are the ones since July 2026. Paul Davis gave its prices of 2023, for Northern Virginia, and wrote that its 2024 list was higher. The companies are compared, never judged, and an office can ask a home for other prices.
+
+With your own days, machines and hours, and what each adds at night, on a weekend and in dear cities: [waterdamagerepair.now/restoration-price-list/brands](https://waterdamagerepair.now/restoration-price-list/brands)
+
+| Line | Unit | Paul Davis | SERVPRO | BMS CAT | BELFOR |
+|---|---|---:|---:|---:|---:|
+| Technician | hour | $71 | $65 | $55 | $68.50 |
+| Supervisor | hour | $78 | $80 | $70 | $75.50 |
+| Project manager | hour | $115 | $110 | $110 | $128 |
+| Mold technician | hour | $81 | $69 | $75 | $83 |
+| Fan | day | $29 | $30 | $32 | $36 |
+| Large dehumidifier | day | $115 | $150 | $165 | $175 |
+| Smallest air scrubber on its list | day | $79 | $90 | $110 | $172 |
+| Portable water extractor | day | $105 | $225 | $250 | $188 |
+| Truck-mounted extractor | day | $657.23 | $522.50 | $525 | $680 |
+| **A small wet room, three days, on a weekday** | job | **$2,083** | **$2,273** | **$2,283** | **$2,673** |
+
+The small wet room is 12 hours of work and 2 of a supervisor, small tools, four fans, a dehumidifier and an air scrubber for three days, and a water extractor for one. The names are trademarks of their owners, which have no part in this dataset.
 
 ## What SERVPRO charged for whole jobs
 
@@ -224,6 +245,7 @@ SERVPRO is a trademark of its owner, which has no part in this dataset.
 - `data/us-water-damage-restoration-unit-prices.csv`: one row per verified line-item unit price, with document metadata and exact source URL.
 - `data/us-water-damage-restoration-documents.json`: one JSON object per public document with all extracted unit prices.
 - `data/us-rebuild-unit-prices.csv`: one row per price for putting a room back (drywall, paint, insulation, floors, trim, roof), with the line's own words, its paper and its Xactimate price list code.
+- `data/restoration-brands-compared.csv`: SERVPRO, BELFOR, Paul Davis and BMS CAT, line by line, from the contracts one university signed with all four.
 - `data/servpro-whole-jobs.csv`: one row per whole SERVPRO job with its cause, building, total, date and paper.
 - `data/servpro-city-payments.csv`: one row per payment two cities made to SERVPRO after their own sewer or water pipes damaged a property, with its month, its amount then and in today's money, and the open record it stands in.
 - `data/us-drying-equipment-rental-rates.csv`: 44 verified daily, weekly and monthly US rental schedules for commercial dehumidifiers, air movers, HEPA scrubbers and submersible pumps across 13 companies.

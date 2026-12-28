@@ -81,6 +81,30 @@
       }
     },
     {
+      "id": "va-gmu614-8379",
+      "state": "VA",
+      "body": "George Mason University",
+      "company": "BELFOR",
+      "provider": "belfor",
+      "kind": "contract",
+      "date": "2026-01",
+      "until": "2027-07",
+      "discount": null,
+      "priceList": null,
+      "prevailing": false,
+      "url": "https://gmu.cobblestone.software/public/ViewFile.aspx?fid=8379&cid=614",
+      "prices": {
+        "technician_hour": 68.5,
+        "supervisor_hour": 75.5,
+        "mold_hour": 83.0,
+        "air_mover": 36.0,
+        "wall_cavity": 158.0,
+        "air_scrubber": 172.0,
+        "ozone": 191.0,
+        "thermal_camera": 28.0
+      }
+    },
+    {
       "id": "fl-lakeworth-2-2",
       "state": "FL",
       "body": "City of Lake Worth Beach",
@@ -349,7 +373,7 @@
       "provider": "belfor",
       "kind": "contract",
       "date": "2024-07",
-      "until": null,
+      "until": "2026-07",
       "discount": null,
       "priceList": null,
       "prevailing": false,
@@ -617,7 +641,7 @@
       "until": null,
       "discount": null,
       "priceList": "CABD8X_OCT23",
-      "prevailing": false,
+      "prevailing": true,
       "url": "https://morongocsd.specialdistrict.org/files/8c29706b9/REMEDIATION+PRELIMINARY+ESTIMATE.pdf",
       "prices": {
         "service_call": 219.28,
@@ -727,7 +751,7 @@
       "until": null,
       "discount": null,
       "priceList": "CABD8X_MAR23",
-      "prevailing": false,
+      "prevailing": true,
       "url": "https://morongocsd.specialdistrict.org/files/7397286fd/Mold+Bid_Servpro.pdf",
       "prices": {
         "service_call_after": 323.04,
