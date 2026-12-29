@@ -9,7 +9,7 @@ Water-Damage Mitigation Quote & Insurance Scope Reality Checker (checks $3,000 t
 US Drying Equipment Rental Rates (44 verified schedules across 13 companies): [waterdamagerepair.now/drying-equipment-rental-cost](https://waterdamagerepair.now/drying-equipment-rental-cost)
 
 - **Documents verified:** 43 (17 with Xactimate regional price-list codes printed on the page)
-- **Line-item unit prices:** 378 across 36 standardized line items
+- **Line-item unit prices:** 390 across 38 standardized line items
 - **States covered (19):** CA, CT, FL, GA, IA, MD, ME, MI, MS, NJ, NM, OR, PA, SC, TX, VA, VT, WA, WI
 - **Read and verified on:** 2026-12-28
 
@@ -53,6 +53,8 @@ US Drying Equipment Rental Rates (44 verified schedules across 13 companies): [w
 | Hydroxyl generator (smoke and mold odor) | per day | $125 | **$225.75** | $307.39 | 13 |
 | Ozone generator (odor) | per day | $100 | **$143** | $191 | 11 |
 | Thermal imaging camera | per day | $25 | **$76.50** | $150 | 10 |
+| Pump for standing water (2-inch trash pump, with hose) | per day | $141.75 | **$163.15** | $168 | 9 |
+| Submersible pump with hose, billed by the hour (2-inch) | per hour | $50.63 | **$75.42** | $126.75 | 3 |
 
 ## Prices by state
 

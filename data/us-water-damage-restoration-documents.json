@@ -77,7 +77,8 @@
         "air_scrubber": 80,
         "contents_hour": 65,
         "hydroxyl": 245,
-        "thermal_camera": 150
+        "thermal_camera": 150,
+        "trash_pump": 155.0
       }
     },
     {
@@ -101,7 +102,8 @@
         "wall_cavity": 158.0,
         "air_scrubber": 172.0,
         "ozone": 191.0,
-        "thermal_camera": 28.0
+        "thermal_camera": 28.0,
+        "trash_pump": 168.0
       }
     },
     {
@@ -224,7 +226,8 @@
         "air_scrubber": 172,
         "mold_hour": 77,
         "ozone": 151,
-        "thermal_camera": 28
+        "thermal_camera": 28,
+        "trash_pump": 168.0
       }
     },
     {
@@ -334,7 +337,8 @@
         "antimicrobial": 0.48,
         "drywall_out_4ft": 13.5,
         "baseboard_out": 1.1,
-        "contents_hour": 62.5
+        "contents_hour": 62.5,
+        "pump_hour": 126.75
       }
     },
     {
@@ -386,7 +390,8 @@
         "wall_cavity": 158.0,
         "air_scrubber": 172.0,
         "ozone": 151.0,
-        "thermal_camera": 28.0
+        "thermal_camera": 28.0,
+        "trash_pump": 168.0
       }
     },
     {
@@ -413,7 +418,8 @@
         "thermal_camera": 150.0,
         "wall_cavity": 145.0,
         "hydroxyl": 220.0,
-        "ozone": 132.0
+        "ozone": 132.0,
+        "trash_pump": 150.0
       }
     },
     {
@@ -465,7 +471,8 @@
         "hydroxyl": 220.0,
         "ozone": 143.0,
         "thermal_camera": 146.72,
-        "wall_cavity": 115.55
+        "wall_cavity": 115.55,
+        "trash_pump": 163.15
       }
     },
     {
@@ -584,7 +591,8 @@
         "air_scrubber": 142.75,
         "wall_cavity": 158,
         "ozone": 151,
-        "thermal_camera": 28
+        "thermal_camera": 28,
+        "trash_pump": 168.0
       }
     },
     {
@@ -927,7 +935,8 @@
         "heat_dry": 180,
         "pad_out": 0.69,
         "hepa_vac": 0.43,
-        "hepa_vac_detail": 0.85
+        "hepa_vac_detail": 0.85,
+        "pump_hour": 75.42
       }
     },
     {
@@ -974,7 +983,8 @@
         "wall_cavity": 144,
         "air_scrubber": 156,
         "ozone": 137,
-        "thermal_camera": 25
+        "thermal_camera": 25,
+        "trash_pump": 153.0
       }
     },
     {
@@ -1000,7 +1010,8 @@
         "air_scrubber_large": 125,
         "mold_hour": 57.75,
         "ozone": 131.25,
-        "hydroxyl": 230
+        "hydroxyl": 230,
+        "trash_pump": 141.75
       }
     },
     {
@@ -1064,7 +1075,8 @@
         "hepa_vac": 0.27,
         "hepa_vac_detail": 0.52,
         "contents_hour": 35.89,
-        "hydroxyl": 180
+        "hydroxyl": 180,
+        "pump_hour": 50.63
       }
     }
   ]
