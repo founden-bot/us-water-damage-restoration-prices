@@ -56,6 +56,15 @@ US Drying Equipment Rental Rates (44 verified schedules across 13 companies): [w
 | Pump for standing water (2-inch trash pump, with hose) | per day | $141.75 | **$163.15** | $168 | 9 |
 | Submersible pump with hose, billed by the hour (2-inch) | per hour | $50.63 | **$75.42** | $126.75 | 3 |
 
+## Write an estimate with these prices
+
+- **Free Excel form:** `water-damage-estimate-template-with-prices.xlsx` has the drying and repair lines with their median prices filled in. Pick a line, type the quantity, and it adds up; your own prices and your state's price level go in the Prices sheet. Blank ones for Word and paper: [waterdamagerepair.now/forms/water-damage-restoration-estimate-template](https://waterdamagerepair.now/forms/water-damage-restoration-estimate-template)
+- **Xactimate:** $350 for one month, $1,725 for six months or $2,690 for a year, per person (Xactware's page, read 30 Dec 2026). Who asks for it, and eight programs by price: [waterdamagerepair.now/restoration-software/xactimate-cost](https://waterdamagerepair.now/restoration-software/xactimate-cost)
+- **Estimates signed and paid on a phone:** QuoteIQ costs $29.99 a month for one person. Code QRPJMJKB at myquoteiq.com takes $1 off every payment, but you pay from the first day instead of after 14 free days. Other programs by team size: [waterdamagerepair.now/restoration-software](https://waterdamagerepair.now/restoration-software)
+- **Machines:** what fans, dehumidifiers and HEPA scrubbers cost to buy, by brand: [waterdamagerepair.now/restoration-equipment-prices](https://waterdamagerepair.now/restoration-equipment-prices)
+
+Some of the links and codes are from our partners. We might earn a commission if you use one.
+
 ## Prices by state
 
 Each state's own public papers, the middle where there are several. One paper is one named company's price, not the going rate.
