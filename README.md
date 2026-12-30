@@ -1,6 +1,6 @@
 # US Water Damage Restoration Unit Prices (Public Contracts, Xactimate Estimates & Invoices)
 
-Verified line-item unit prices charged by US water damage restoration companies, read directly from 43 public contracts, Xactimate estimates, invoices and published schedules across 19 US states (2020-04 to 2026-09).
+Verified line-item unit prices charged by US water damage restoration companies, read directly from 42 public contracts, Xactimate estimates, invoices and published schedules across 19 US states (2020-04 to 2026-09).
 
 Interactive bill checker, IICRC S500 fan/dehumidifier counter and full source table: [waterdamagerepair.now/restoration-price-list](https://waterdamagerepair.now/restoration-price-list)
 
@@ -8,8 +8,8 @@ Water-Damage Mitigation Quote & Insurance Scope Reality Checker (checks $3,000 t
 
 US Drying Equipment Rental Rates (44 verified schedules across 13 companies): [waterdamagerepair.now/drying-equipment-rental-cost](https://waterdamagerepair.now/drying-equipment-rental-cost)
 
-- **Documents verified:** 43 (17 with Xactimate regional price-list codes printed on the page)
-- **Line-item unit prices:** 390 across 38 standardized line items
+- **Documents verified:** 42 (17 with Xactimate regional price-list codes printed on the page)
+- **Line-item unit prices:** 381 across 38 standardized line items
 - **States covered (19):** CA, CT, FL, GA, IA, MD, ME, MI, MS, NJ, NM, OR, PA, SC, TX, VA, VT, WA, WI
 - **Read and verified on:** 2026-12-28
 
@@ -17,22 +17,22 @@ US Drying Equipment Rental Rates (44 verified schedules across 13 companies): [w
 
 | Line item | Unit | Low | Median | High | Docs |
 |---|---|---:|---:|---:|---:|
-| Air mover (centrifugal carpet fan) | per day | $24.88 | **$30** | $38 | 28 |
+| Air mover (centrifugal carpet fan) | per day | $24.88 | **$30** | $38 | 27 |
 | Axial air mover (high-volume fan) | per day | $28.29 | **$35** | $43 | 15 |
 | Small dehumidifier (up to 69 ppd) | per day | $55.55 | **$78** | $93.83 | 4 |
 | Mid-size LGR dehumidifier (70 to 109 ppd) | per day | $75.76 | **$96.02** | $149 | 15 |
 | Large LGR dehumidifier (110 to 159 ppd) | per day | $103.25 | **$137.50** | $182 | 14 |
-| HEPA air scrubber / negative air fan | per day | $70 | **$79** | $172 | 30 |
+| HEPA air scrubber / negative air fan | per day | $70 | **$79** | $172 | 29 |
 | Large HEPA air scrubber (1,000+ CFM) | per day | $105 | **$140** | $175 | 15 |
-| Wall cavity drying / injection system | per day | $115.55 | **$145** | $158 | 11 |
+| Wall cavity drying / injection system | per day | $115.55 | **$144.50** | $158 | 10 |
 | Hardwood floor drying mat system | per day | Only 1 | **$180** | Only 1 | 1 |
 | Electric heat drying system | per day | $180 | **$180** | $181 | 3 |
 | Desiccant dehumidifier (up to 1,000 CFM) | per day | $446 | **$575** | $800 | 5 |
 | Emergency service call (business hours) | each | $125 | **$197.73** | $450 | 10 |
 | Emergency service call (after hours) | each | $117.81 | **$294.68** | $371.20 | 9 |
 | Equipment setup, take down and monitoring | per hour | $41.94 | **$73.77** | $123.85 | 16 |
-| Water restoration technician | per hour | $35.89 | **$68.31** | $115 | 25 |
-| Project supervisor / lead technician | per hour | $56 | **$75.50** | $128 | 21 |
+| Water restoration technician | per hour | $35.89 | **$68.41** | $115 | 24 |
+| Project supervisor / lead technician | per hour | $56 | **$76.25** | $128 | 20 |
 | Water extraction from carpet (clean water) | per sq ft | $0.46 | **$0.54** | $0.60 | 4 |
 | Water extraction from hard floor (clean water) | per sq ft | $0.22 | **$0.24** | $0.26 | 2 |
 | Water extraction from carpet (Cat 3 / sewage) | per sq ft | Only 1 | **$1.43** | Only 1 | 1 |
@@ -46,14 +46,14 @@ US Drying Equipment Rental Rates (44 verified schedules across 13 companies): [w
 | Apply antimicrobial agent | per sq ft | $0.10 | **$0.35** | $0.49 | 15 |
 | Containment barrier (poly sheeting) | per sq ft | $0.85 | **$1.22** | $1.55 | 8 |
 | Haul debris (pickup truck load) | each | $130.24 | **$169.21** | $236.39 | 6 |
-| Mold remediation technician | per hour | $57.75 | **$73.50** | $115.60 | 14 |
+| Mold remediation technician | per hour | $57.75 | **$70** | $115.60 | 13 |
 | Moving, inventory and packing of contents | per hour | $35.89 | **$54.93** | $85 | 11 |
 | HEPA vacuuming | per sq ft | $0.27 | **$0.50** | $0.79 | 4 |
 | HEPA vacuuming, detailed | per sq ft | $0.47 | **$0.98** | $1.55 | 9 |
 | Hydroxyl generator (smoke and mold odor) | per day | $125 | **$225.75** | $307.39 | 13 |
-| Ozone generator (odor) | per day | $100 | **$143** | $191 | 11 |
-| Thermal imaging camera | per day | $25 | **$76.50** | $150 | 10 |
-| Pump for standing water (2-inch trash pump, with hose) | per day | $141.75 | **$163.15** | $168 | 9 |
+| Ozone generator (odor) | per day | $100 | **$140** | $191 | 10 |
+| Thermal imaging camera | per day | $25 | **$125** | $150 | 9 |
+| Pump for standing water (2-inch trash pump, with hose) | per day | $141.75 | **$159.08** | $168 | 8 |
 | Submersible pump with hose, billed by the hour (2-inch) | per hour | $50.63 | **$75.42** | $126.75 | 3 |
 
 ## Write an estimate with these prices
@@ -84,7 +84,7 @@ Each state's own public papers, the middle where there are several. One paper is
 | PA | 1 | $66 | n/a | n/a | n/a | n/a | SERVPRO of Ebensburg for Central Cambria School District, 2025-08 |
 | SC | 2 | n/a | $41.97 | $26.56 | $95.51 | n/a | Rumsey Construction & Renovation for University of South Carolina, 2023-07 |
 | TX | 1 | $68.31 | n/a | $29.70 | n/a | n/a | SERVPRO of Amarillo for TXShare, North Central Texas Council of Governments, 2024-05 |
-| VA | 7 | $65 | $52.22 | $32 | n/a | $156.13 | BELFOR for George Mason University, 2026-01 |
+| VA | 6 | $66.75 | $52.22 | $31 | n/a | $156.13 | BELFOR for George Mason University, 2026-01 |
 | VT | 1 | $75 | n/a | n/a | $145 | n/a | PuroClean Managed Services for State of Vermont, 2023-07 |
 | WA | 1 | $100.45 | $100.45 | $33 | $85 | $282.74 | SERVPRO of Central Seattle for Washington State Patrol, 2024-01 |
 

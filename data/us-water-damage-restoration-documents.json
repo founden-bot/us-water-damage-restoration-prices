@@ -370,31 +370,6 @@
       }
     },
     {
-      "id": "va-gmu614-6851",
-      "state": "VA",
-      "body": "George Mason University",
-      "company": "BELFOR",
-      "provider": "belfor",
-      "kind": "contract",
-      "date": "2024-07",
-      "until": "2026-07",
-      "discount": null,
-      "priceList": null,
-      "prevailing": false,
-      "url": "https://gmu.cobblestone.software/public/ViewFile.aspx?fid=6851&cid=614",
-      "prices": {
-        "technician_hour": 59.0,
-        "supervisor_hour": 65.0,
-        "mold_hour": 77.0,
-        "air_mover": 36.0,
-        "wall_cavity": 158.0,
-        "air_scrubber": 172.0,
-        "ozone": 151.0,
-        "thermal_camera": 28.0,
-        "trash_pump": 168.0
-      }
-    },
-    {
       "id": "va-gmu613-6846",
       "state": "VA",
       "body": "George Mason University",
