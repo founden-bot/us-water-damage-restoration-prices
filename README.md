@@ -2,6 +2,13 @@
 
 Verified line-item unit prices charged by US water damage restoration companies, read directly from 42 public contracts, Xactimate estimates, invoices and published schedules across 19 US states (2020-04 to 2026-09).
 
+## 2027 US Burst-Pipe, Frozen-Pipe & Water-Mitigation Cost Index (2,808 Cities)
+
+- **Interactive 2,808-City 2027 Cost Index & Live Local Help:** [waterdamagerepair.now/water-damage-freeze-cost-index-2027](https://waterdamagerepair.now/water-damage-freeze-cost-index-2027) ([Local Pipe-Repair & Water-Cleanup Dispatch](https://waterdamagerepair.now/water-damage-freeze-cost-index-2027#help))
+- **2027 Planning Baselines:** 1,331 of 2,808 US cities & towns average ≥10 January nights ≤20°F (NOAA 1991–2020). Burst-pipe plumbing repair runs **$200–$3,000** (+$100–$300 emergency visit), while water damage restoration is billed separately at **$1,409–$6,400** ($3–$4/sq ft clean-water drying).
+- **Open CC BY 4.0 Data & Citations:** [Zenodo DOI 10.5281/zenodo.25887281](https://zenodo.org/records/25887281) · [GitHub Release v2027.4](https://github.com/founden-bot/us-water-damage-freeze-data/releases/tag/v2027.4) · [GitHub Pages Mirror](https://founden-bot.github.io/us-water-damage-freeze-data/2027-guides/burst-pipe-water-mitigation-cost-index-2027.html)
+
+
 Interactive bill checker, IICRC S500 fan/dehumidifier counter and full source table: [waterdamagerepair.now/restoration-price-list](https://waterdamagerepair.now/restoration-price-list)
 
 Water-Damage Mitigation Quote & Insurance Scope Reality Checker (checks $3,000 to $15,000 drying quotes and adjuster scopes against IICRC S500 worksheets, these public bills and 44 US rental rates, with a printable itemized question sheet): [waterdamagerepair.now/tools/mitigation-quote-checker](https://waterdamagerepair.now/tools/mitigation-quote-checker)
